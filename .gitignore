@@ -1,0 +1,77 @@
+############################
+# Python
+############################
+_pycache_/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+
+############################
+# Virtual Environments
+############################
+venv/
+env/
+ENV/
+.venv/
+**/venv/
+**/env/
+**/.venv/
+*/_env/
+
+############################
+# Django secrets & settings
+############################
+.env
+.env.*
+*.env
+
+# Local settings overrides
+local_settings.py
+settings_local.py
+
+############################
+# Django runtime files
+############################
+*.log
+db.sqlite3
+media/
+staticfiles/
+
+############################
+# Collected static files
+############################
+staticfiles/
+static_root/
+
+############################
+# Migrations (KEEP OR IGNORE?)
+############################
+# Uncomment if this is a COURSE project
+# **/migrations/
+
+############################
+# ML / Data / Spark
+############################
+**/site-packages/
+*.dll
+*.lib
+*.pyd
+*.so
+*.jar
+*.class
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pkl
+
+############################
+# IDE / OS
+############################
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,14 @@
+
+{% extends 'main/base.html' %}
+{% block content %}
+    <h2>My Projects</h2>
+    <br>
+    <hr>
+    {% for project in projects.all %}
+      <h3>{{ project.title }}</h3>
+      <p>{{ project.descreption }}</p>
+
+      <br>
+    {% endfor %}
+
+{% endblock %}
